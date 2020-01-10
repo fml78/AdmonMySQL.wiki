@@ -1,7 +1,9 @@
 # Prácticas
 
 * [Creación de una máquina virtual en Oracle VirtualBox para instalar el sistema operativo CentOS 8.](https://youtu.be/sK2ME2N_i8o)
-* [Conexión SSH a maquina virtual con CentOS utilizando MobaXterm](https://youtu.be/9vOFUhN3dDI)
+* [Instalación de CentOS 8](https://www.dropbox.com/s/y5ke1wc1wambws4/2020-01-09%2019-00-43%20Instalaci%C3%B3n%20de%20CentOS%208.mkv?dl=0)
+* [Primer inicio de CentOS 8](https://youtu.be/UNIDlszlUIo)
+* [Conexión SSH a máquina virtual con CentOS utilizando MobaXterm](https://youtu.be/9vOFUhN3dDI)
 
 # Actividades
 * [Actividad No. 1: Instalación y configuración de MySQL 8 en CentOS 8 usando paquetes precompilados](https://docs.google.com/document/d/1KGBz91Fmyi-hBhBSowdbaDLGtksydQbRGZSvWE4TqdQ/edit?usp=sharing)
