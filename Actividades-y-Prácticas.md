@@ -11,3 +11,4 @@
 * [Actividad No. 3: Administracion de MySQL desde la línea de comandos](https://docs.google.com/document/d/15x8uI_lIgOVbUIiCkew678QLpNTV-62WhGI94HuShSM/edit?usp=sharing)
 * [Actividad No. 4: Configuración de tablas federadas en MySQL 8](https://docs.google.com/document/d/1Mz8dEkL9CyOBGjd1N-AqSkJ_8qobqQ8bIAxQ5iNNMn4/edit?usp=sharing)
 * [Actividad No. 5: Replicación asíncrona en MySQL](https://docs.google.com/document/d/1LzXQ0vSix8-wZeF_QzsSkUNqC_5BsJ0fnxOPqv_5ATc/edit?usp=sharing)
+* [Actividad No. 6: Instalación de Moodle 3 en CentOS 8](https://docs.google.com/document/d/10hCW7TZxg_8cATRvcpjZdS8e4UWarzwtB5-9CjgOqXc/edit?usp=sharing)
