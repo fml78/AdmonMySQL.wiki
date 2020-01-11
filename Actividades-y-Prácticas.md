@@ -10,3 +10,4 @@
 * [Actividad No. 2: Creación de bases de datos en MySQL/MariaDB](https://docs.google.com/document/d/1iWgO1YofMvT_tt4QTlZB2S-ln695yt2AAauRbtJWrYY/edit?usp=sharing)
 * [Actividad No. 3: Administracion de MySQL desde la línea de comandos](https://docs.google.com/document/d/15x8uI_lIgOVbUIiCkew678QLpNTV-62WhGI94HuShSM/edit?usp=sharing)
 * [Actividad No. 4: Configuración de tablas federadas en MySQL 8](https://docs.google.com/document/d/1Mz8dEkL9CyOBGjd1N-AqSkJ_8qobqQ8bIAxQ5iNNMn4/edit?usp=sharing)
+* [Actividad No. 5: Replicación asíncrona en MySQL](https://docs.google.com/document/d/1LzXQ0vSix8-wZeF_QzsSkUNqC_5BsJ0fnxOPqv_5ATc/edit?usp=sharing)
